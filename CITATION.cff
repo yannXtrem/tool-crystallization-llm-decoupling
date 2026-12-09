@@ -1,6 +1,5 @@
 cff-version: 1.2.0
 message: "If you use or reference this paper, please cite it as below."
-type: report
 authors:
   - family-names: "Mvogo Bekono"
     given-names: "Yannick"
@@ -20,6 +19,20 @@ keywords:
   - Code-First Agents
   - GDPR
   - AI Act
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Mvogo Bekono"
+      given-names: "Yannick"
+      affiliation: "Yanka Kupala State University of Grodno"
+      orcid: "https://orcid.org/0009-0002-7992-9359"
+  title: "Tool Crystallization and LLM Decoupling for Enterprise Terminals"
+  institution:
+    name: "Yanka Kupala State University of Grodno"
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.24996212
+  url: "https://github.com/yannXtrem/tool-crystallization-llm-decoupling"
 
 
 
